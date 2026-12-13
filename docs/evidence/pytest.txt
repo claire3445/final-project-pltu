@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.6.0 -- /home/lailansdctr26/pltu-pipeline/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/lailansdctr26/pltu-pipeline
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.15.1
+collecting ... collected 26 items
+
+tests/test_alert.py::test_webhook_receives_message PASSED                [  3%]
+tests/test_alert.py::test_without_webhook_only_logs PASSED               [  7%]
+tests/test_dag.py::test_task_order PASSED                                [ 11%]
+tests/test_dag.py::test_safety_settings PASSED                           [ 15%]
+tests/test_dag.py::test_schedule_covers_only_2025 PASSED                 [ 19%]
+tests/test_ingest.py::test_pagination_collects_all_rows PASSED           [ 23%]
+tests/test_ingest.py::test_retry_after_server_error PASSED               [ 26%]
+tests/test_ingest.py::test_wrong_key_fails_without_retry PASSED          [ 30%]
+tests/test_ingest.py::test_watermark_skips_loaded_month PASSED           [ 34%]
+tests/test_ingest.py::test_month_range_handles_february PASSED           [ 38%]
+tests/test_pipeline.py::test_rerun_is_idempotent PASSED                  [ 42%]
+tests/test_pipeline.py::test_dirty_rows_are_quarantined PASSED           [ 46%]
+tests/test_pipeline.py::test_analysis_waits_for_full_year_then_reports PASSED [ 50%]
+tests/test_quality.py::test_good_row_passes PASSED                       [ 53%]
+tests/test_quality.py::test_bad_row_is_quarantined_with_reason[change0-gross_load negatif] PASSED [ 57%]
+tests/test_quality.py::test_bad_row_is_quarantined_with_reason[change1-op_time di luar 0-1] PASSED [ 61%]
+tests/test_quality.py::test_bad_row_is_quarantined_with_reason[change2-jam di luar 0-23] PASSED [ 65%]
+tests/test_quality.py::test_bad_row_is_quarantined_with_reason[change3-kolom kunci kosong] PASSED [ 69%]
+tests/test_quality.py::test_bad_row_is_quarantined_with_reason[change4-heat rate mustahil] PASSED [ 73%]
+tests/test_quality.py::test_duplicate_key_keeps_one PASSED               [ 76%]
+tests/test_quality.py::test_offline_row_with_empty_values_is_valid PASSED [ 80%]
+tests/test_quality.py::test_missing_required_column_stops_pipeline PASSED [ 84%]
+tests/test_transform.py::test_normal_hour_gets_heat_rate PASSED          [ 88%]
+tests/test_transform.py::test_partial_or_low_load_hour_is_transition_without_heat_rate PASSED [ 92%]
+tests/test_transform.py::test_offline_hour PASSED                        [ 96%]
+tests/test_transform.py::test_substitute_flag_is_marked PASSED           [100%]
+
+============================= 26 passed in 11.23s ==============================

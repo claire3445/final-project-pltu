@@ -1,0 +1,2 @@
+NAME                      IMAGE                   COMMAND                  SERVICE   CREATED       STATUS       PORTS
+pltu-pipeline-airflow-1   pltu-pipeline-airflow   "/usr/bin/dumb-init …"   airflow   8 hours ago   Up 8 hours   127.0.0.1:8080->8080/tcp
