@@ -1,0 +1,424 @@
+facilityId,facilityName,stateCode,unitId,operatingStatus
+3,Barry,AL,5,Operating
+26,E C Gaston,AL,5,Operating
+59,Platte,NE,1,Operating
+60,Gerald Whelan Energy Center,NE,1,Operating
+60,Gerald Whelan Energy Center,NE,2,Operating
+108,Holcomb,KS,SGU1,Operating
+113,Cholla,AZ,1,Operating
+113,Cholla,AZ,3,Operating
+127,Oklaunion Power Station,TX,1,Long-term Cold Storage
+130,Cross,SC,1,Operating
+130,Cross,SC,2,Operating
+130,Cross,SC,3,Operating
+130,Cross,SC,4,Operating
+136,Seminole (136),FL,2,Operating
+160,Apache Station,AZ,3,Operating
+165,Grand River Dam Authority,OK,1,Retired
+165,Grand River Dam Authority,OK,2,Operating
+298,Limestone,TX,LIM1,Operating
+298,Limestone,TX,LIM2,Operating
+470,Comanche (470),CO,2,Operating
+470,Comanche (470),CO,3,Operating
+525,Hayden,CO,H1,Operating
+525,Hayden,CO,H2,Operating
+564,Curtis H. Stanton Energy Center,FL,1,Operating
+564,Curtis H. Stanton Energy Center,FL,2,Operating
+594,Indian River,DE,4,Operating
+602,Brandon Shores,MD,1,Operating
+602,Brandon Shores,MD,2,Operating
+628,Crystal River,FL,4,Operating
+628,Crystal River,FL,5,Operating
+667,Northside,FL,1A,Operating
+667,Northside,FL,2A,Operating
+703,Bowen,GA,1BLR,Operating
+703,Bowen,GA,2BLR,Operating
+703,Bowen,GA,3BLR,Operating
+703,Bowen,GA,4BLR,Operating
+876,Kincaid Generating Station,IL,1,Operating
+876,Kincaid Generating Station,IL,2,Operating
+879,Powerton,IL,51,Operating
+879,Powerton,IL,52,Operating
+879,Powerton,IL,61,Operating
+879,Powerton,IL,62,Operating
+889,Baldwin Energy Complex,IL,1,Operating
+889,Baldwin Energy Complex,IL,2,Operating
+963,Dallman,IL,4,Operating
+976,Marion,IL,123,Operating
+983,Clifty Creek,IN,1,Operating
+983,Clifty Creek,IN,2,Operating
+983,Clifty Creek,IN,3,Operating
+983,Clifty Creek,IN,4,Operating
+983,Clifty Creek,IN,5,Operating
+983,Clifty Creek,IN,6,Operating
+994,IPL - Petersburg Generating Station,IN,3,Operating
+994,IPL - Petersburg Generating Station,IN,4,Operating
+997,Michigan City Generating Station,IN,12,Operating
+1001,Cayuga,IN,1,Operating
+1001,Cayuga,IN,2,Operating
+1004,Edwardsport Generating Station,IN,CTG1,Operating
+1004,Edwardsport Generating Station,IN,CTG2,Operating
+1012,F B Culley Generating Station,IN,2,Operating
+1012,F B Culley Generating Station,IN,3,Operating
+1040,Whitewater Valley,IN,1,Operating
+1040,Whitewater Valley,IN,2,Operating
+1073,Prairie Creek,IA,3,Operating
+1082,Walter Scott Jr. Energy Center,IA,3,Operating
+1082,Walter Scott Jr. Energy Center,IA,4,Operating
+1091,George Neal North,IA,3,Operating
+1167,Muscatine,IA,8,Operating
+1167,Muscatine,IA,9,Operating
+1241,La Cygne,KS,1,Operating
+1241,La Cygne,KS,2,Operating
+1250,Lawrence Energy Center,KS,4,Operating
+1250,Lawrence Energy Center,KS,5,Operating
+1355,E W Brown,KY,3,Operating
+1356,Ghent,KY,1,Operating
+1356,Ghent,KY,2,Operating
+1356,Ghent,KY,3,Operating
+1356,Ghent,KY,4,Operating
+1364,Mill Creek,KY,2,Operating
+1364,Mill Creek,KY,3,Operating
+1364,Mill Creek,KY,4,Operating
+1379,Shawnee,KY,1,Operating
+1379,Shawnee,KY,2,Operating
+1379,Shawnee,KY,3,Operating
+1379,Shawnee,KY,4,Operating
+1379,Shawnee,KY,5,Operating
+1379,Shawnee,KY,6,Operating
+1379,Shawnee,KY,7,Operating
+1379,Shawnee,KY,8,Operating
+1379,Shawnee,KY,9,Operating
+1384,John S. Cooper,KY,1,Operating
+1384,John S. Cooper,KY,2,Operating
+1393,R S Nelson,LA,6,Operating
+1710,J H Campbell,MI,1,Operating
+1710,J H Campbell,MI,2,Operating
+1710,J H Campbell,MI,3,Operating
+1733,Monroe,MI,1,Operating
+1733,Monroe,MI,2,Operating
+1733,Monroe,MI,3,Operating
+1733,Monroe,MI,4,Operating
+1893,Boswell Energy Center,MN,3,Operating
+1893,Boswell Energy Center,MN,4,Operating
+1915,Allen S King,MN,1,Operating
+2079,Hawthorn,MO,5A,Operating
+2103,Labadie,MO,1,Operating
+2103,Labadie,MO,2,Operating
+2103,Labadie,MO,3,Operating
+2103,Labadie,MO,4,Operating
+2107,Sioux,MO,1,Operating
+2107,Sioux,MO,2,Operating
+2123,Columbia,MO,6,Operating
+2123,Columbia,MO,7,Operating
+2167,New Madrid Power Plant,MO,1,Operating
+2167,New Madrid Power Plant,MO,2,Operating
+2168,Thomas Hill Energy Center,MO,MB1,Operating
+2168,Thomas Hill Energy Center,MO,MB2,Operating
+2168,Thomas Hill Energy Center,MO,MB3,Operating
+2240,Lon D Wright Power Plant,NE,8,Operating
+2277,Sheldon,NE,1,Operating
+2277,Sheldon,NE,2,Operating
+2291,North Omaha Station,NE,4,Operating
+2291,North Omaha Station,NE,5,Operating
+2364,Merrimack,NH,1,Operating
+2364,Merrimack,NH,2,Operating
+2367,Schiller,NH,4,Operating
+2367,Schiller,NH,6,Operating
+2442,Four Corners Steam Elec Station,NM,4,Operating
+2442,Four Corners Steam Elec Station,NM,5,Operating
+2712,Roxboro,NC,1,Operating
+2712,Roxboro,NC,2,Operating
+2712,Roxboro,NC,3A,Operating
+2712,Roxboro,NC,3B,Operating
+2712,Roxboro,NC,4A,Operating
+2712,Roxboro,NC,4B,Operating
+2721,Cliffside,NC,5,Operating
+2721,Cliffside,NC,6,Operating
+2727,Marshall,NC,1,Operating
+2727,Marshall,NC,2,Operating
+2727,Marshall,NC,3,Operating
+2727,Marshall,NC,4,Operating
+2817,Leland Olds,ND,1,Operating
+2817,Leland Olds,ND,2,Operating
+2823,Milton R Young,ND,B1,Operating
+2823,Milton R Young,ND,B2,Operating
+2828,Cardinal,OH,1,Operating
+2828,Cardinal,OH,2,Operating
+2828,Cardinal,OH,3,Operating
+2832,Miami Fort Power Station,OH,6,Operating
+2832,Miami Fort Power Station,OH,7,Operating
+2832,Miami Fort Power Station,OH,8,Operating
+2876,Kyger Creek,OH,1,Operating
+2876,Kyger Creek,OH,2,Operating
+2876,Kyger Creek,OH,3,Operating
+2876,Kyger Creek,OH,4,Operating
+2876,Kyger Creek,OH,5,Operating
+2952,Muskogee,OK,6,Operating
+2963,Northeastern,OK,3313,Operating
+3118,Conemaugh,PA,1,Operating
+3118,Conemaugh,PA,2,Operating
+3130,Seward,PA,1,Operating
+3130,Seward,PA,2,Operating
+3136,Keystone,PA,1,Operating
+3136,Keystone,PA,2,Operating
+3140,"Brunner Island, LLC",PA,1,Operating
+3140,"Brunner Island, LLC",PA,2,Operating
+3140,"Brunner Island, LLC",PA,3,Operating
+3297,Wateree,SC,WAT1,Operating
+3297,Wateree,SC,WAT2,Operating
+3298,Williams,SC,WIL1,Operating
+3399,Cumberland,TN,1,Operating
+3399,Cumberland,TN,2,Operating
+3403,Gallatin,TN,1,Operating
+3403,Gallatin,TN,2,Operating
+3403,Gallatin,TN,3,Operating
+3403,Gallatin,TN,4,Operating
+3407,Kingston,TN,1,Operating
+3407,Kingston,TN,2,Operating
+3407,Kingston,TN,3,Operating
+3407,Kingston,TN,4,Operating
+3407,Kingston,TN,5,Operating
+3407,Kingston,TN,6,Operating
+3407,Kingston,TN,7,Operating
+3407,Kingston,TN,8,Operating
+3407,Kingston,TN,9,Operating
+3470,W A Parish,TX,WAP5,Operating
+3470,W A Parish,TX,WAP6,Operating
+3470,W A Parish,TX,WAP7,Operating
+3470,W A Parish,TX,WAP8,Operating
+3845,Centralia,WA,BW22,Operating
+3935,John E Amos,WV,1,Operating
+3935,John E Amos,WV,2,Operating
+3935,John E Amos,WV,3,Operating
+3943,Fort Martin Power Station,WV,1,Operating
+3943,Fort Martin Power Station,WV,2,Operating
+3944,Harrison Power Station,WV,1,Operating
+3944,Harrison Power Station,WV,2,Operating
+3944,Harrison Power Station,WV,3,Operating
+3946,Willow Island Power Station,WV,1,Long-term Cold Storage
+3946,Willow Island Power Station,WV,2,Long-term Cold Storage
+3948,Mitchell (WV),WV,1,Operating
+3948,Mitchell (WV),WV,2,Operating
+3954,Mount Storm Power Station,WV,1,Operating
+3954,Mount Storm Power Station,WV,2,Operating
+3954,Mount Storm Power Station,WV,3,Operating
+4041,South Oak Creek,WI,7,Operating
+4041,South Oak Creek,WI,8,Operating
+4050,Edgewater (4050),WI,5,Operating
+4078,Weston,WI,3,Operating
+4078,Weston,WI,4,Operating
+4158,Dave Johnston,WY,BW41,Operating
+4158,Dave Johnston,WY,BW42,Operating
+4158,Dave Johnston,WY,BW43,Operating
+4158,Dave Johnston,WY,BW44,Operating
+4162,Naughton,WY,1,Operating
+4162,Naughton,WY,2,Operating
+4271,J P Madgett,WI,B1,Operating
+6002,James H Miller Jr,AL,1,Operating
+6002,James H Miller Jr,AL,2,Operating
+6002,James H Miller Jr,AL,3,Operating
+6002,James H Miller Jr,AL,4,Operating
+6004,Pleasants Power Station,WV,1,Operating
+6004,Pleasants Power Station,WV,2,Operating
+6009,White Bluff,AR,1,Operating
+6009,White Bluff,AR,2,Operating
+6017,Newton,IL,1,Operating
+6018,East Bend,KY,2,Operating
+6021,Craig,CO,C1,Operating
+6021,Craig,CO,C2,Operating
+6021,Craig,CO,C3,Operating
+6030,Coal Creek,ND,1,Operating
+6030,Coal Creek,ND,2,Operating
+6034,Belle River,MI,1,Operating
+6034,Belle River,MI,2,Operating
+6041,H L Spurlock,KY,1,Operating
+6041,H L Spurlock,KY,2,Operating
+6041,H L Spurlock,KY,3,Operating
+6041,H L Spurlock,KY,4,Operating
+6055,Big Cajun 2,LA,2B1,Operating
+6055,Big Cajun 2,LA,2B3,Operating
+6064,Nearman Creek,KS,N1,Operating
+6065,Iatan,MO,1,Operating
+6065,Iatan,MO,2,Operating
+6068,Jeffrey Energy Center,KS,1,Operating
+6068,Jeffrey Energy Center,KS,2,Operating
+6068,Jeffrey Energy Center,KS,3,Operating
+6071,Trimble County,KY,1,Operating
+6071,Trimble County,KY,2,Operating
+6073,Daniel Electric Generating Plant,MS,1,Operating
+6073,Daniel Electric Generating Plant,MS,2,Operating
+6076,Colstrip,MT,3,Operating
+6076,Colstrip,MT,4,Operating
+6077,Gerald Gentleman Station,NE,1,Operating
+6077,Gerald Gentleman Station,NE,2,Operating
+6085,R M Schahfer Generating Station,IN,17,Operating
+6085,R M Schahfer Generating Station,IN,18,Operating
+6090,Sherburne County,MN,1,Operating
+6090,Sherburne County,MN,3,Operating
+6095,Sooner,OK,1,Operating
+6095,Sooner,OK,2,Operating
+6096,Nebraska City Station,NE,1,Operating
+6096,Nebraska City Station,NE,2,Operating
+6098,Big Stone,SD,1,Operating
+6101,Wyodak,WY,BW91,Operating
+6113,Gibson,IN,1,Operating
+6113,Gibson,IN,2,Operating
+6113,Gibson,IN,3,Operating
+6113,Gibson,IN,4,Operating
+6113,Gibson,IN,5,Operating
+6138,Flint Creek Power Plant,AR,1,Operating
+6139,Welsh Power Plant,TX,1,Operating
+6139,Welsh Power Plant,TX,3,Operating
+6146,Martin Lake,TX,1,Operating
+6146,Martin Lake,TX,2,Operating
+6146,Martin Lake,TX,3,Operating
+6165,Hunter,UT,1,Operating
+6165,Hunter,UT,2,Operating
+6165,Hunter,UT,3,Operating
+6166,Rockport,IN,MB1,Operating
+6166,Rockport,IN,MB2,Operating
+6177,Coronado Generating Station,AZ,U1B,Operating
+6177,Coronado Generating Station,AZ,U2B,Operating
+6178,Coleto Creek,TX,1,Operating
+6179,Sam Seymour,TX,1,Operating
+6179,Sam Seymour,TX,2,Operating
+6179,Sam Seymour,TX,3,Operating
+6180,Oak Grove,TX,1,Operating
+6180,Oak Grove,TX,2,Operating
+6183,San Miguel,TX,SM-1,Operating
+6190,Brame Energy Center,LA,2,Operating
+6193,Harrington Station,TX,062B,Operating
+6193,Harrington Station,TX,063B,Operating
+6194,Tolk Station,TX,171B,Operating
+6194,Tolk Station,TX,172B,Operating
+6195,John Twitty Energy Center,MO,1,Operating
+6195,John Twitty Energy Center,MO,2,Operating
+6204,Laramie River,WY,1,Operating
+6204,Laramie River,WY,2,Operating
+6204,Laramie River,WY,3,Operating
+6213,Merom,IN,1SG1,Operating
+6213,Merom,IN,2SG1,Operating
+6248,Pawnee,CO,1,Operating
+6249,Winyah,SC,1,Operating
+6249,Winyah,SC,2,Operating
+6249,Winyah,SC,3,Operating
+6249,Winyah,SC,4,Operating
+6250,Mayo,NC,1A,Operating
+6250,Mayo,NC,1B,Operating
+6254,Ottumwa,IA,1,Operating
+6257,Scherer,GA,1,Operating
+6257,Scherer,GA,2,Operating
+6257,Scherer,GA,3,Operating
+6264,Mountaineer (1301),WV,1,Operating
+6288,Healy Power Plant,AK,1,Operating
+6288,Healy Power Plant,AK,2,Operating
+6469,Antelope Valley,ND,B1,Operating
+6469,Antelope Valley,ND,B2,Operating
+6481,Intermountain,UT,1SGA,Operating
+6481,Intermountain,UT,2SGA,Operating
+6641,Independence,AR,1,Operating
+6641,Independence,AR,2,Operating
+6664,Louisa,IA,101,Operating
+6705,Alcoa Allowance Management Inc,IN,1,Operating
+6705,Alcoa Allowance Management Inc,IN,2,Operating
+6705,Alcoa Allowance Management Inc,IN,3,Operating
+6705,Alcoa Allowance Management Inc,IN,4,Operating
+6761,Rawhide Energy Station,CO,101,Operating
+6768,Sikeston,MO,1,Operating
+6772,Hugo,OK,1,Operating
+6823,D B Wilson,KY,W1,Operating
+7030,Twin Oaks,TX,U1,Operating
+7030,Twin Oaks,TX,U2,Operating
+7097,J K Spruce,TX,**1,Operating
+7097,J K Spruce,TX,**2,Operating
+7213,Clover Power Station,VA,1,Operating
+7213,Clover Power Station,VA,2,Operating
+7343,George Neal South,IA,4,Operating
+7504,Neil Simpson II,WY,001,Operating
+7790,Bonanza,UT,1-1,Operating
+8023,Columbia,WI,1,Operating
+8023,Columbia,WI,2,Operating
+8042,Belews Creek,NC,1,Operating
+8042,Belews Creek,NC,2,Operating
+8066,Jim Bridger,WY,BW73,Operating
+8066,Jim Bridger,WY,BW74,Operating
+8069,Huntington,UT,1,Operating
+8069,Huntington,UT,2,Operating
+8102,Gen J M Gavin,OH,1,Operating
+8102,Gen J M Gavin,OH,2,Operating
+8219,Ray D Nixon,CO,1,Operating
+8222,Coyote,ND,B1,Operating
+8223,Springerville Generating Station,AZ,1,Operating
+8223,Springerville Generating Station,AZ,2,Operating
+8223,Springerville Generating Station,AZ,4,Operating
+8223,Springerville Generating Station,AZ,TS3,Operating
+8224,North Valmy,NV,1,Operating
+8224,North Valmy,NV,2,Operating
+10017,RockTenn West Point Mill,VA,002,Operating
+10113,Gilberton Power Company,PA,031,Operating
+10113,Gilberton Power Company,PA,032,Operating
+10143,Colver Green Energy,PA,AAB01,Operating
+10151,Grant Town Power Plant,WV,1A,Operating
+10151,Grant Town Power Plant,WV,1B,Operating
+10343,Mt. Carmel Cogeneration,PA,SG-101,Operating
+10603,Ebensburg Power Company,PA,031,Operating
+10671,River Valley,OK,1A,Operating
+10671,River Valley,OK,1B,Operating
+10671,River Valley,OK,2A,Operating
+10671,River Valley,OK,2B,Operating
+10849,Northshore Mining Silver Bay Power,MN,PB1,Operating
+10849,Northshore Mining Silver Bay Power,MN,PB2,Operating
+10865,Archer Daniels Midland Co.,IL,FBC1,Operating
+10865,Archer Daniels Midland Co.,IL,FBC2,Operating
+10865,Archer Daniels Midland Co.,IL,FBC3,Operating
+10865,Archer Daniels Midland Co.,IL,FBC4,Operating
+10865,Archer Daniels Midland Co.,IL,FBC5,Operating
+10865,Archer Daniels Midland Co.,IL,FBC6,Operating
+10865,Archer Daniels Midland Co.,IL,FBC7,Operating
+10865,Archer Daniels Midland Co.,IL,FBC8,Operating
+10865,Archer Daniels Midland Co.,IL,FBC9,Operating
+50240,Purdue University-Wade Utility,IN,5,Operating
+50254,"WestRock Kraft Paper, Roanoke Rapids",NC,001,Operating
+50397,Pixelle Specialty Solutions,PA,036,Operating
+50481,Eastman Chemical Company,TN,325-30,Operating
+50481,Eastman Chemical Company,TN,325-31,Operating
+50481,Eastman Chemical Company,TN,83-23,Operating
+50481,Eastman Chemical Company,TN,83-24,Operating
+50491,Axiall Corporation Natrium Plant,WV,002,Operating
+50491,Axiall Corporation Natrium Plant,WV,003,Operating
+50611,"Rausch Creek Generation, LLC",PA,031,Operating
+50776,Panther Creek Energy Facility,PA,1,Operating
+50776,Panther Creek Energy Facility,PA,2,Operating
+50835,TES Filer City Station,MI,1,Operating
+50835,TES Filer City Station,MI,2,Operating
+50888,Northampton Generating Plant,PA,NGC01,Operating
+50900,WestRock Virginia Corp Covington Ops,VA,001,Operating
+50900,WestRock Virginia Corp Covington Ops,VA,004,Operating
+50951,Sunnyside Cogeneration Associates,UT,1,Operating
+50974,Scrubgrass Generating Plant,PA,1,Operating
+50974,Scrubgrass Generating Plant,PA,2,Operating
+54276,University of NC Chapel Hill,NC,ES001,Operating
+54276,University of NC Chapel Hill,NC,ES002,Operating
+54634,St. Nicholas Cogeneration Project,PA,1,Operating
+55076,Red Hills Generation Facility,MS,AA001,Operating
+55076,Red Hills Generation Facility,MS,AA002,Operating
+55479,Wygen I,WY,001,Operating
+55749,Hardin Generating Station,MT,U1,Operating
+55856,Prairie State Generating Station,IL,01,Operating
+55856,Prairie State Generating Station,IL,02,Operating
+56068,Elm Road Generating Station,WI,1,Operating
+56068,Elm Road Generating Station,WI,2,Operating
+56224,TS Power Plant,NV,001,Operating
+56319,Wygen II,WY,001,Operating
+56456,Plum Point Energy Station,AR,1,Operating
+56564,John W. Turk Jr. Power Plant,AR,SN-01,Operating
+56596,Wygen III,WY,001,Operating
+56609,Dry Fork Station,WY,01,Operating
+56611,Sandy Creek Energy Station,TX,S01,Operating
+56671,Longview Power,WV,001,Operating
+56786,Spiritwood Station,ND,001,Operating
+56808,Virginia City Hybrid Energy Center,VA,1,Operating
+56808,Virginia City Hybrid Energy Center,VA,2,Operating
+880102,"AES Puerto Rico, LP",PR,1,Operating
+880102,"AES Puerto Rico, LP",PR,2,Operating

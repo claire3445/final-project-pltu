@@ -1,3 +1,4 @@
 [
-  {"facility_id": 0, "unit_ids": ["GANTI_HASIL_PILIH_UNIT"]}
+  {"facility_id": 130, "unit_ids": ["3", "4"]},
+  {"facility_id": 703, "unit_ids": ["1BLR", "3BLR", "4BLR"]}
 ]

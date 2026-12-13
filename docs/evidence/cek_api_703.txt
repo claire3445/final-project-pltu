@@ -1,0 +1,15 @@
+1) Jumlah baris: 2976
+2) Kolom kontrak yang tidak ada: tidak ada, aman
+3) Nilai heatInputMeasureFlg: {'Calculated': 2491, nan: 485}
+3) Nilai co2MassMeasureFlg: {'Measured': 2491, nan: 485}
+4) Ditolak kontrak: 0
+5) Total beban sebulan per unit (MWh):
+         gross_load  weighted  resmi_campd
+unit_id                                   
+1BLR       398592.0  398592.0     398592.0
+2BLR       328543.0  328276.9     328276.9
+3BLR       516932.0  516261.7     516261.7
+4BLR       411941.0  411558.5     411558.5
+   resmi mendekati 'weighted'  -> energi = gross_load x op_time
+   resmi mendekati 'gross_load' -> energi = gross_load saja
+6) Histogram beban: reports/histogram_beban.png
