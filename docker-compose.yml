@@ -1,0 +1,18 @@
+services:
+  airflow:
+    build: .
+    command: standalone
+    user: "${AIRFLOW_UID:-50000}:0"  # Linux: isi AIRFLOW_UID=$(id -u) di .env
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      PYTHONPATH: /opt/project/src
+      PLTU_DATA_DIR: /opt/project/data
+      PLTU_REPORTS_DIR: /opt/project/reports
+      PLTU_UNITS_FILE: /opt/project/config/units.json
+      CAMPD_API_KEY: ${CAMPD_API_KEY:?isi CAMPD_API_KEY di file .env}
+      WEBHOOK_URL: ${WEBHOOK_URL:-}
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - .:/opt/project
