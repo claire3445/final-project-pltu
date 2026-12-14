@@ -1,0 +1,7 @@
+unit_key
+130-3       70.0
+130-4       71.0
+703-1BLR    69.0
+703-3BLR    82.0
+703-4BLR    77.0
+Name: ramp, dtype: float64
