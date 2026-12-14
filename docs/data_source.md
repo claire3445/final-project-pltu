@@ -6,7 +6,7 @@
 | Link | https://campd.epa.gov dan https://www.epa.gov/power-sector/cam-api-portal |
 | Pemilik | U.S. Environmental Protection Agency |
 | Lisensi / syarat pakai | ISI setelah membaca halaman resminya, sertakan link |
-| Tanggal akses | ISI |
+| Tanggal akses | 13 Desember 2026 |
 | Versi / periode | 1 Januari - 31 Desember 2025, diambil pada tanggal akses |
 | Unit observasi | satu unit pembangkit pada satu jam |
 | Unit yang dipakai | ISI: nama facility, unit_id, negara bagian |
